@@ -1,28 +1,28 @@
 Temas actuales de comunicación digital – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 26/05/2026
+Nombre de la rama: joshua_fernandez
 
 Lee los temas sugeridos por el docente de comunicaciones durante la clase y responde.
 
 1. ¿Qué tema actual se mencionó en la clase?
 Ejemplos: desinformación, IA generativa, confianza en noticias, convivencia digital, gobernanza de plataformas, violencia digital, participación juvenil.
 
-Respuesta:
+Respuesta: El tema principal del que se hablo fue la desinformación
 
 2. ¿Por qué ese tema afecta la participación ciudadana?
 
-Respuesta:
+Respuesta: Ya que basamos nuestras opiniones en base al contenido que consumimos, si consumimos contenido desinformativo la participación ciudadana sera complicada
 
 3. ¿Qué riesgo puede generar para una comunidad?
 
-Respuesta:
+Respuesta: Se corre el riesgo de toma de desiciones influenciadas bajo contenido desinformativo, division de la comunidad, etc.
 
 4. ¿Qué acción responsable podría tomar una comunidad frente a ese tema?
 
-Respuesta:
+Respuesta: Verificacion de fuentes, revisar quien esta diciendo ello
 
 5. ¿Cómo podría ayudar una plataforma digital comunitaria a informar mejor sobre ese tema?
 
-Respuesta:
+Respuesta: Como programadores podemos diseñar nuestras plataformas de ayuda a la comunidad de forma ordenada, sin mensajes alarmistas, que generen odio, no incentivar mas estos problemas

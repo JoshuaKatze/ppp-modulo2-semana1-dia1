@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 26/05/2026
+Nombre de la rama: joshua_fernandez
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 - transparencia
 
-Respuesta:
+Respuesta: Una comunidad necesita herramientas digitales centralizadas porque la tecnología mal gestionada puede fragmentar el tejido social,
+mientras que plataformas estructuradas con lenguaje claro fortalecen la participación ciudadana al descentralizar el debate público.
+Al habilitar canales formales para recibir propuestas e inquietudes, se previene la propagación de rumores y se fomenta la prevención de desinformación,
+evitando el pánico colectivo que suelen generar las cadenas no verificadas en redes sociales abiertas. Asimismo, cuando los administradores o líderes
+comunitarios responden con responsabilidad y fundamentan sus decisiones en datos verificables, se construye una sólida confianza comunitaria y una sana
+convivencia digital. En última instancia, programar y diseñar estas herramientas con un enfoque social transparente permite que el código no sea solo un
+conjunto de funciones técnicas, sino un puente hacia la construcción de una verdadera cultura de paz en el territorio.

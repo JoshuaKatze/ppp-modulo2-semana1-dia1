@@ -1,47 +1,47 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 26/05/2026
+Nombre de la rama: joshua_fernandez
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: Express es un Framework, nos ayuda a facilitarnos la vida con lineas mas sencillas para el backend
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta: Node.js es la base para ejecutar, Express es mas como las herramientas que no facilitan la vida, y express depende de node.js
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Instala las herramientas express en el equipo, sin este no se podrian ejecutar comandos de Express de forma correcta
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: Inicia el servidor, si no lo usamos la pagina no cargara en el navegador, funciona gracias al package.json
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta:  Es el camino que espera el servidor que haga un usuario para de esta forma realizar una accion, ejm: /login, /menu, /user, etc.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: Get significa el que usuario esta pidiendo información
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: para cuando el usuario quiere crear o enviar información
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: viene de request, es basicamente la peticion del usuario, contiene su información
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta: de response, es la respuesta que se le da al usuario, lo que el servidor le devuelve al usuario, un texto, imagen, hasta un error
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: La respuesta es facil pues facilita el proceso de creacion de por ejemplo; una plataforma para entregar y recibir propuestas de la comunidad, sin esta serias mas complicado el codigo, un dolor de cabeza
